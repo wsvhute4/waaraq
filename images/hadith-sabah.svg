@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+<rect width="600" height="900" fill="#D9D9C4"/>
+<rect x="34" y="34" width="532" height="832" rx="8" fill="none" stroke="#78815A" stroke-width="4" opacity=".7"/>
+<path d="M75 230 Q300 80 525 230" fill="none" stroke="#78815A" stroke-width="3" opacity=".45"/>
+<path d="M100 690 Q300 590 500 690" fill="none" stroke="#78815A" stroke-width="3" opacity=".45"/>
+<g fill="#78815A" opacity=".75"><path d="M300 135 C245 75 220 120 300 190 C380 120 355 75 300 135Z"/><path d="M260 180 C195 130 180 180 270 225Z"/><path d="M340 180 C405 130 420 180 330 225Z"/></g>
+<text x="300" y="390" text-anchor="middle" font-family="Tahoma,Arial,sans-serif" font-size="64" font-weight="bold" fill="#4A3328">حديث الصباح</text>
+<path d="M150 445 H450" stroke="#78815A" stroke-width="3"/>
+<text x="300" y="505" text-anchor="middle" font-family="Tahoma,Arial,sans-serif" font-size="30" fill="#5C5148">تأملات وأفكار</text>
+<g transform="translate(170 590)" fill="none" stroke="#78815A" stroke-width="12" stroke-linejoin="round">
+<path d="M0 20 Q125 -20 250 20 V180 Q125 140 0 180Z"/>
+<path d="M125 15 V165"/>
+</g>
+<text x="300" y="820" text-anchor="middle" font-family="Tahoma,Arial,sans-serif" font-size="34" font-weight="bold" fill="#4A3328">وَرَق</text>
+</svg>

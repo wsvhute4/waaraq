@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>وَرَق | حيث تبدأ الحكاية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-inner">
+      <div class="top-actions">
+        <a href="#" class="login-link">♟ تسجيل الدخول</a><span>|</span>
+        <button class="icon-btn" aria-label="بحث" onclick="document.querySelector('#searchInput').focus()">⌕</button><span>|</span>
+        <a href="books.html" class="cart-link">🛒 <span id="cartCount">0</span></a>
+      </div>
+      <span class="welcome">أهلاً بك في وَرَق</span>
+    </div>
+  </div>
+  <header class="site-header container">
+    <a class="brand" href="index.html"><span class="brand-leaf">❧</span><strong>وَرَق</strong><small>حيث تبدأ الحكاية</small></a>
+    <nav class="main-nav">
+      <a class="active" href="index.html">الرئيسية</a>
+      <a href="books.html">الكتب</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">مساحة للقراءة والمعرفة</p>
+        <h1>وَرَق</h1>
+        <p>تصفّح عالماً من الكتب واختر حكايتك القادمة. نؤمن أن لكل كتاب أثراً، ولكل قارئ رحلة تستحق أن تبدأ.</p>
+        <a class="btn" href="books.html">استكشف الكتب</a>
+    </section>
+    <section class="video-section container">
+      <div class="video-frame">
+        <div class="video-overlay">
+          <span class="play-button">▶</span>
+          <strong>اكتشف عالم القراءة</strong>
+          <p>نافذتك إلى المعرفة والإلهام</p>
+        </div>
+        <video controls poster="images/video-poster.svg" aria-label="فيديو تعريفي عن القراءة">
+          <source src="images/intro-video.mp4" type="video/mp4">
+          متصفحك لا يدعم تشغيل الفيديو.
+        </video>
+      </div>
+    </section>
+    <section class="container section-block">
+      <div class="section-heading"><span></span><h2>التصنيفات الرئيسية</h2><span></span></div>
+      <div class="category-grid">
+        <a class="category-card" href="books.html?category=روايات"><span>♧</span><b>روايات</b></a>
+        <a class="category-card" href="books.html?category=تاريخ"><span>▤</span><b>تاريخ</b></a>
+        <a class="category-card" href="books.html?category=أدب وثقافة"><span>▣</span><b>أدب وثقافة</b></a>
+        <a class="category-card" href="books.html?category=تطوير الذات"><span>▥</span><b>تطوير الذات</b></a>
+        <a class="category-card" href="books.html?category=علوم"><span>❀</span><b>علوم</b></a>
+      </div>
+    </section>
+    <section class="container section-block">
+      <div class="section-heading"><span></span><h2>كتب مميزة</h2><span></span></div>
+      <div class="book-grid featured-books">
+        <article class="book-card"><img class="featured-cover-img" src="gk.jpeg" alt="غلاف كتاب حكايات صغيرة"><h3>حكايات صغيرة</h3><p>مجموعة قصص ملهمة</p><div class="stars">★★★★★</div><div class="book-bottom"><b>60 ر.س</b><button class="small-btn add-cart">أضف للسلة</button></div></article>
+        <article class="book-card"><img class="featured-cover-img" src="hhhd.jpeg" alt="غلاف كتاب حديث الصباح"><h3>حديث الصباح</h3><p>تأملات وأفكار</p><div class="stars">★★★★☆</div><div class="book-bottom"><b>45 ر.س</b><button class="small-btn add-cart">أضف للسلة</button></div></article>
+        <article class="book-card"><img class="featured-cover-img" src="nkk.jpeg" alt="غلاف كتاب تاريخ المدن"><h3>تاريخ المدن</h3><p>رحلة عبر الزمن</p><div class="stars">★★★★★</div><div class="book-bottom"><b>65 ر.س</b><button class="small-btn add-cart">أضف للسلة</button></div></article>
+        <article class="book-card"><img class="featured-cover-img" src="vc.jpeg" alt="غلاف كتاب ظلال الماضي"><h3>ظلال الماضي</h3><p>رواية اجتماعية</p><div class="stars">★★★★☆</div><div class="book-bottom"><b>55 ر.س</b><button class="small-btn add-cart">أضف للسلة</button></div></article>
+      </div>
+    </section>
+    <section class="container benefits">
+      <div><span>◎</span><b>سهولة التصفح</b><p>واجهة واضحة وتجربة مريحة</p></div>
+      <div><span>◇</span><b>اختيارات متنوعة</b><p>كتب تناسب اهتماماتك</p></div>
+      <div><span>◎</span><b>جودة المحتوى</b><p>عناوين مختارة بعناية</p></div>
+      <div><span>✧</span><b>رحلة قراءة ممتعة</b><p>اكتشف كتابك القادم</p></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3>عن وَرَق</h3><p>وَرَق مساحة إلكترونية تهدف إلى نشر ثقافة القراءة وتوفير الكتب المميزة لكل قارئ.</p></div>
+      <div><h3>روابط سريعة</h3><a href="index.html">الرئيسية</a><a href="books.html">الكتب</a><a href="contact.html">تواصل معنا</a></div>
+      <div><h3>مساعدة</h3><a href="contact.html">الأسئلة الشائعة</a><a href="contact.html">سياسة الخصوصية</a><a href="contact.html">الشروط والأحكام</a></div>
+      <div><h3>تابعنا</h3><div class="socials"><a href="#">◎</a><a href="#">𝕏</a><a href="#">f</a><a href="#">✉</a></div></div>
+    </div>
+    <div class="copyright">جميع الحقوق محفوظة © 2026 وَرَق</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

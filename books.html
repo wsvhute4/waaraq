@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الكتب | وَرَق</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-strip"><div class="container top-inner"><div class="top-actions"><a href="#" class="login-link">♟ تسجيل الدخول</a><span>|</span><button class="icon-btn" onclick="document.querySelector('#searchInput').focus()">⌕</button><span>|</span><a href="#" class="cart-link">🛒 <span id="cartCount">0</span></a></div><span class="welcome">أهلاً بك في وَرَق</span></div></div>
+  <header class="site-header container">
+    <a class="brand" href="index.html"><span class="brand-leaf">❧</span><strong>وَرَق</strong><small>حيث تبدأ الحكاية</small></a>
+    <nav class="main-nav"><a href="index.html">الرئيسية</a><a class="active" href="books.html">الكتب</a><a href="contact.html">تواصل معنا</a></nav>
+  </header>
+  <main class="container page-main">
+    <section class="page-banner"><div><h1>جميع الكتب</h1><p>اكتشف مجموعتنا المختارة من الكتب</p></div><span class="banner-leaves">❧</span></section>
+    <div class="catalog-layout">
+      <aside class="filter-panel">
+        <h3>☷ ترتيب السعر</h3>
+        <select id="sortSelect" class="field"><option value="default">من الأقل إلى الأعلى</option><option value="low">السعر: من الأقل للأعلى</option><option value="high">السعر: من الأعلى للأقل</option></select>
+        <hr><h3>⚑ تصفية حسب النوع</h3>
+        <label class="filter-option"><input type="radio" name="category" value="all" checked> الكل</label>
+        <label class="filter-option"><input type="radio" name="category" value="روايات"> روايات</label>
+        <label class="filter-option"><input type="radio" name="category" value="تاريخ"> تاريخ</label>
+        <label class="filter-option"><input type="radio" name="category" value="أدب وثقافة"> أدب وثقافة</label>
+        <label class="filter-option"><input type="radio" name="category" value="تطوير الذات"> تطوير الذات</label>
+        <label class="filter-option"><input type="radio" name="category" value="علوم"> علوم</label>
+      </aside>
+      <section class="catalog-content">
+        <div class="catalog-toolbar"><span>عرض <b id="resultCount">8</b> كتاب في الصفحة</span><div class="toolbar-controls"><input id="searchInput" class="field search-field" type="search" placeholder="ابحث عن كتاب..."><select class="field" id="perPage"><option>12</option><option>8</option><option>4</option></select></div></div>
+        <div class="book-grid catalog-grid" id="bookGrid">
+          <article class="book-card" data-category="روايات" data-price="60" data-title="حكايات صغيرة"><div class="book-cover cover-one"><span>حكايات صغيرة</span></div><h3>حكايات صغيرة</h3><p>مجموعة قصص ملهمة</p><div class="stars">★★★★★</div><div class="book-bottom"><b>60 ر.س</b><button class="small-btn add-cart">أضف للسلة</button></div></article>
+          <article class="book-card" data-category="تاريخ" data-price="65" data-title="تاريخ المدن"><div class="book-cover cover-three"><span>تاريخ المدن</span></div><h3>تاريخ المدن</h3><p>رحلة عبر الزمن</p><div class="stars">★★★★☆</div><div class="book-bottom"><b>65 ر.س</b><button class="small-btn add-cart">أضف للسلة</button></div></article>
+          <article class="book-card" data-category="أدب وثقافة" data-price="45" data-title="حديث الصباح"><div class="book-cover cover-two"><span>حديث الصباح</span></div><h3>حديث الصباح</h3><p>تأملات وأفكار</p><div class="stars">★★★★★</div><div class="book-bottom"><b>45 ر.س</b><button class="small-btn add-cart">أضف للسلة</button></div></article>
+          <article class="book-card" data-category="تطوير الذات" data-price="55" data-title="ظلال الماضي"><div class="book-cover cover-four"><span>ظلال الماضي</span></div><h3>ظلال الماضي</h3><p>رواية اجتماعية</p><div class="stars">★★★★☆</div><div class="book-bottom"><b>55 ر.س</b><button class="small-btn add-cart">أضف للسلة</button></div></article>
+          <article class="book-card" data-category="علوم" data-price="70" data-title="عالم المعرفة"><div class="book-cover cover-five"><span>عالم المعرفة</span></div><h3>عالم المعرفة</h3><p>مدخل مبسط للعلوم</p><div class="stars">★★★★★</div><div class="book-bottom"><b>70 ر.س</b><button class="small-btn add-cart">أضف للسلة</button></div></article>
+          <article class="book-card" data-category="روايات" data-price="50" data-title="على ضفاف الحكاية"><div class="book-cover cover-six"><span>على ضفاف الحكاية</span></div><h3>على ضفاف الحكاية</h3><p>رواية أدبية</p><div class="stars">★★★★☆</div><div class="book-bottom"><b>50 ر.س</b><button class="small-btn add-cart">أضف للسلة</button></div></article>
+          <article class="book-card" data-category="تطوير الذات" data-price="75" data-title="خطوة للأمام"><div class="book-cover cover-seven"><span>خطوة للأمام</span></div><h3>خطوة للأمام</h3><p>أفكار للتغيير والتطور</p><div class="stars">★★★★★</div><div class="book-bottom"><b>75 ر.س</b><button class="small-btn add-cart">أضف للسلة</button></div></article>
+          <article class="book-card" data-category="تاريخ" data-price="40" data-title="ذاكرة المكان"><div class="book-cover cover-eight"><span>ذاكرة المكان</span></div><h3>ذاكرة المكان</h3><p>حكايات من التاريخ</p><div class="stars">★★★★☆</div><div class="book-bottom"><b>40 ر.س</b><button class="small-btn add-cart">أضف للسلة</button></div></article>
+        </div>
+        <div class="empty-state" id="emptyState" hidden>لا توجد كتب مطابقة لبحثك.</div>
+        <div class="pagination"><button>‹</button><button class="selected">1</button><button>2</button><button>3</button><span>...</span><button>8</button><button>›</button></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid"><div><h3>عن وَرَق</h3><p>وَرَق مساحة إلكترونية تهدف إلى نشر ثقافة القراءة وتوفير الكتب المميزة.</p></div><div><h3>روابط سريعة</h3><a href="index.html">الرئيسية</a><a href="books.html">الكتب</a><a href="contact.html">تواصل معنا</a></div><div><h3>مساعدة</h3><a href="contact.html">الأسئلة الشائعة</a><a href="contact.html">سياسة الخصوصية</a></div><div><h3>تابعنا</h3><div class="socials"><a href="#">◎</a><a href="#">𝕏</a><a href="#">f</a><a href="#">✉</a></div></div></div><div class="copyright">جميع الحقوق محفوظة © 2026 وَرَق</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
